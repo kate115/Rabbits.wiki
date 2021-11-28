@@ -9,3 +9,6 @@ In the last section, we talked about quotes. Here are two quotes to prove that r
   Why is the rabbit unafraid? Because he's smarter than the panther.
 ***
   Bunnies... are like human beings in many ways.
+## Table of "Wikis"
+- Home
+- 
