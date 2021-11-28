@@ -1,0 +1,1 @@
+This wiki has information about Rabbit Land and will tell all of the good aspects of it.
