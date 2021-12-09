@@ -1,1 +1,1 @@
-To learn more about the creator, go to kate115's account.
+To learn more about the creator, go to kate115's account. She will have good information that you should know.
